@@ -1,0 +1,3 @@
+PERMANENCIA = int(1)
+TARIFA = float(5)
+TOTAL_VAGAS = 20
